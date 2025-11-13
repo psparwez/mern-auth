@@ -1,0 +1,29 @@
+{
+  "name": "mern-jwt-auth",
+  "version": "1.0.0",
+  "private": "true",
+  "scripts": {
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "type-check": "tsc --noEmit",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "src/**/*.{ts,tsx}": [
+      "prettier --write",
+      "tsc --noEmit"
+    ]
+  },
+  "author": {
+    "name": "psparwez",
+    "url": "https://github.com/psparwez"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "-": "^0.0.1",
+    "prettier": "^3.6.2"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}
